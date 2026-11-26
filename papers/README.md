@@ -1,8 +1,8 @@
 # Paper desk
 
-Last successful check (India): 2026-11-25
+Last successful check (India): 2026-11-26
 
-8 indexed matches in the 90-day window. Showing up to 25 newest first.
+7 indexed matches in the 90-day window. Showing up to 25 newest first.
 Scope: open-access MED records on budding yeast telomeres and telomerase.
 
 [Read the worked journal club](../study/journal-club.md)
@@ -14,4 +14,3 @@ Scope: open-access MED records on budding yeast telomeres and telomerase.
 - 2026-09-01 · [Genomic Evidence of Early\-Diverging Domesticated Lineages in Norwegian Farmhouse Yeast\.](https://europepmc.org/article/MED/42657995)
 - 2026-09-01 · [A translocation within the Ogataea species complex alters local subtelomeric chromatin while maintaining overall genome organization\.](https://europepmc.org/article/MED/42460698)
 - 2026-09-01 · [Alternative lengthening of telomeres is dependent on RAD52 and RAD51 gene function in the budding yeast Naumovozyma castellii\.](https://europepmc.org/article/MED/42302291)
-- 2026-08-28 · [SpotMAX\: A generalist framework for multidimensional automatic spot detection and quantification\.](https://europepmc.org/article/MED/42664352)
