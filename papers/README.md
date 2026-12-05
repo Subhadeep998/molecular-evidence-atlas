@@ -1,6 +1,6 @@
 # Paper desk
 
-Last successful check (India): 2026-12-04
+Last successful check (India): 2026-12-05
 
 4 indexed matches in the 90-day window. Showing up to 25 newest first.
 Scope: open-access MED records on budding yeast telomeres and telomerase.
